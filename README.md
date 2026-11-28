@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Easy | 2026-11-28 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Easy | 2026-11-28 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-28 |
 
