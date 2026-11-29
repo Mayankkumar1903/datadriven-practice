@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Easy | 2026-11-29 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-29 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Easy | 2026-11-29 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Easy | 2026-11-29 |
