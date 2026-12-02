@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Medium | 2026-12-02 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-12-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-12-01 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Medium | 2026-12-01 |
