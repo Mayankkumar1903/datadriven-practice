@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-12-03 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Easy | 2026-12-03 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-02 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-02 |
