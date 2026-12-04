@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-12-04 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Easy | 2026-12-04 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Easy | 2026-12-04 |
 | [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-12-04 |
