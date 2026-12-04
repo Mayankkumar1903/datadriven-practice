@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Everyone Counts](./practice/sql/everyone-counts) | SQL | Easy | 2026-12-04 |
 | [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-12-04 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-12-03 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Easy | 2026-12-03 |

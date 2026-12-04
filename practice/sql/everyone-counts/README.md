@@ -1,0 +1,18 @@
+# Everyone Counts
+
+*Every account lands in a segment, even the ones with nothing on file.*
+
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/everyone_counts)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-04 |
+| Accepted | on the first submission |
+| Time | 6 min |
+| Hints | none |
+| Query complexity | O(n), optimal |
+| Concepts | Counting, Grouping, Group Filtering, Query Basics, Filtering |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
