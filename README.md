@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Easy | 2026-12-04 |
 | [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-12-04 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Easy | 2026-12-04 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Easy | 2026-12-04 |
