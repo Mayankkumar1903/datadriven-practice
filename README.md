@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-12-05 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-05 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-12-05 |
 | [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-12-05 |
