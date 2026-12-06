@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Medium | 2026-12-02 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-12-02 |
-| [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-12-01 |
+| [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-12-01 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-12-01 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-12-01 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-11-29 |
