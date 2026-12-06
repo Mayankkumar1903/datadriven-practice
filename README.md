@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Easy | 2026-12-04 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Easy | 2026-12-04 |
 | [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-12-04 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-12-03 |
+| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-12-03 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-12-03 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-02 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-02 |
