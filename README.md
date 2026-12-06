@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-11-29 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Medium | 2026-11-29 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-11-29 |
-| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Medium | 2026-11-29 |
+| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-11-29 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-11-29 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-28 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-28 |
