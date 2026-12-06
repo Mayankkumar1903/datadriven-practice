@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-12-01 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Medium | 2026-12-01 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-12-01 |
-| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-11-29 |
+| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-11-29 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-11-29 |
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Hard | 2026-11-29 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-29 |
