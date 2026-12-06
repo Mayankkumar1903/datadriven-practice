@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Easy | 2026-11-29 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-29 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Easy | 2026-11-29 |
-| [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Easy | 2026-11-29 |
+| [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-11-29 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-11-29 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-11-29 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-11-29 |
