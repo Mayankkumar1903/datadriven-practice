@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-12-07 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-07 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-07 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-05 |
