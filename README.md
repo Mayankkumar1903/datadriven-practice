@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-10 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-12-10 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-12-08 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-08 |
