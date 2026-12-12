@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-12-12 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-12 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-12-12 |
