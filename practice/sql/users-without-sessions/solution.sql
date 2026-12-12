@@ -1,4 +1,4 @@
 select u.user_id , username , email 
-from users u where not exists
-(select 1 from user_sessions us where
- us.user_id = u.user_id)
+from users u left join user_sessions us 
+on u.user_id = us.user_id 
+where us.user_id is null
