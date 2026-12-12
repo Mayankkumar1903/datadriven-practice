@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-12-12 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-12-12 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-12 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-12-12 |
