@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-14 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-12-14 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-12 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-12-12 |
