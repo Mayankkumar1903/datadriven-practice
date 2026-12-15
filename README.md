@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-12-15 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-12-15 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-15 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-12-14 |
