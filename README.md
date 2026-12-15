@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-15 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-12-14 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-14 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-12-14 |
