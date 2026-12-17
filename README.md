@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-12-17 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-12-16 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-12-16 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-12-16 |
