@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three Clouds](./practice/spark/three-clouds) | Spark | Medium | 2026-12-19 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
 | [Lines on the Map](./practice/spark/lines-on-the-map) | Spark | Medium | 2026-12-17 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-12-17 |
