@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-21 |
 | [Service Alert Frequency](./practice/spark/service-alert-frequency) | Spark | Medium | 2026-12-20 |
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-12-20 |
 | [The Weight of a Verdict](./practice/spark/the-weight-of-a-verdict) | Spark | Medium | 2026-12-20 |
