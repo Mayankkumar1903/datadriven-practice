@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-12-21 |
 | [Regional Profits](./practice/spark/regional-profits) | Spark | Medium | 2026-12-21 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-12-21 |
 | [Services With Most Error Occurrences](./practice/spark/services-with-most-error-occurrences) | Spark | Medium | 2026-12-21 |
