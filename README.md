@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-15 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-12-14 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-12-14 |
-| [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-12-14 |
+| [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-12-14 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-12 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-12-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
