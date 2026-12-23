@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-12-05 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-05 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-12-04 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-12-04 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-12-04 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-04 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-12-04 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-04 |
