@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-12-14 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-14 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-12-14 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-12 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-12 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-12-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-12-12 |
