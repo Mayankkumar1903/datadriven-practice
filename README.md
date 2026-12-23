@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-12-12 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-12-12 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-12-12 |
-| [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-12-10 |
+| [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-10 |
 | [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-10 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-10 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-12-08 |
