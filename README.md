@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-05 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-12-04 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-12-04 |
-| [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-12-04 |
+| [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-04 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-12-04 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-04 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-12-04 |
