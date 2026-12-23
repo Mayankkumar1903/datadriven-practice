@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-12 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-12-12 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-12-12 |
-| [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-12 |
+| [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-12-12 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-12-12 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-12-12 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-12-10 |
