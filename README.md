@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-12-15 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-15 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-12-14 |
-| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-14 |
+| [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-12-14 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-12-14 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-12 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-12-12 |
