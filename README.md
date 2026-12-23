@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-08 |
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-12-07 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-07 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-07 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-07 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-05 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-05 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-05 |
