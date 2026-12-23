@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-11-29 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-29 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-11-29 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-28 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-28 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-28 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-28 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-28 |
