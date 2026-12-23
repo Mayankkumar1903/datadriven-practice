@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-04 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-12-04 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-12-04 |
-| [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-12-04 |
+| [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-12-04 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-12-03 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-12-03 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-02 |
