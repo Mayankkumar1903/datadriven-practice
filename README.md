@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-12-10 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-12-08 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-08 |
-| [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-12-07 |
+| [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-12-07 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-07 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-07 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-05 |
