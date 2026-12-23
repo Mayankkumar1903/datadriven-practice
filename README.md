@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-10 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-12-10 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-12-08 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-08 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-08 |
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-12-07 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-07 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-07 |
