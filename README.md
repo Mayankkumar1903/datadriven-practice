@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-05 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-05 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-05 |
-| [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-12-05 |
+| [We'll Be in Touch](./practice/sql/we-ll-be-in-touch) | SQL | Medium | 2026-12-05 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-05 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-12-04 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-12-04 |
