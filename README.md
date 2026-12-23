@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-12-12 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-12-10 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-10 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-12-10 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-10 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-12-08 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-08 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-12-07 |
