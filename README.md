@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-12-04 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-12-04 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-04 |
-| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-12-04 |
+| [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-12-04 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-04 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-12-04 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-12-04 |
