@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-12 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-12-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
-| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-12-12 |
+| [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-12-12 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-12 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-12-12 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-12-12 |
