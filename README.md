@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-12-07 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-07 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-07 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-05 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-05 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-05 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-05 |
 | [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-12-05 |
