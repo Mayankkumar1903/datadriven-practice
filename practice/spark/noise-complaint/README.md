@@ -1,8 +1,8 @@
-# Service Alert Frequency
+# Noise Complaint
 
-*How often does each service trigger alerts?*
+*Whoever paged us most gets named*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/service_alert_frequency)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/noise_complaint)
 
 ## How it went
 

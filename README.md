@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-12-21 |
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-12-21 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-21 |
-| [Service Alert Frequency](./practice/spark/service-alert-frequency) | Spark | Medium | 2026-12-20 |
+| [Noise Complaint](./practice/spark/noise-complaint) | Spark | Medium | 2026-12-20 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-12-20 |
 | [The Weight of a Verdict](./practice/spark/the-weight-of-a-verdict) | Spark | Medium | 2026-12-20 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-12-20 |
