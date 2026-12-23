@@ -93,7 +93,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-11-29 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-28 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-28 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-11-28 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-28 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-28 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-28 |
 
