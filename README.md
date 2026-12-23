@@ -94,7 +94,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-28 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-28 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-11-28 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-28 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-28 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-28 |
 
 <!-- datadriven:index:end -->
