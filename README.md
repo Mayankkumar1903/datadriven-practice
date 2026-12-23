@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [The Weight of a Verdict](./practice/spark/the-weight-of-a-verdict) | Spark | Medium | 2026-12-20 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-12-20 |
 | [Daily and Weekly Active Users](./practice/spark/daily-and-weekly-active-users) | Spark | Medium | 2026-12-19 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-19 |
+| [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-19 |
 | [Three Clouds](./practice/spark/three-clouds) | Spark | Medium | 2026-12-19 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
 | [Lines on the Map](./practice/spark/lines-on-the-map) | Spark | Medium | 2026-12-17 |
