@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-12-21 |
 | [Unclaimed Territory](./practice/spark/unclaimed-territory) | Spark | Medium | 2026-12-21 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-12-21 |
-| [Services With Most Error Occurrences](./practice/spark/services-with-most-error-occurrences) | Spark | Medium | 2026-12-21 |
+| [Personal Worst](./practice/spark/personal-worst) | Spark | Medium | 2026-12-21 |
 | [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2026-12-21 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-12-21 |
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-12-21 |
