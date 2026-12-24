@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-12-04 |
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-12-04 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-12-03 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-12-03 |
+| [Short Staffed](./practice/sql/short-staffed) | SQL | Hard | 2026-12-03 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-02 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-12-02 |
