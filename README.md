@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Outranked, Not Outearned](./practice/sql/outranked-not-outearned) | SQL | Medium | 2026-12-23 |
 | [Selling Where Nobody Lives](./practice/spark/selling-where-nobody-lives) | Spark | Medium | 2026-12-22 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-22 |
-| [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-12-21 |
+| [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-12-21 |
 | [Unclaimed Territory](./practice/spark/unclaimed-territory) | Spark | Medium | 2026-12-21 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-12-21 |
 | [Services With Most Error Occurrences](./practice/spark/services-with-most-error-occurrences) | Spark | Medium | 2026-12-21 |
