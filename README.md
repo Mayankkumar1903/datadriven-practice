@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
 | [Lines on the Map](./practice/spark/lines-on-the-map) | Spark | Medium | 2026-12-17 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-12-17 |
-| [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-12-17 |
+| [The Unwitting Crowd](./practice/sql/the-unwitting-crowd) | SQL | Medium | 2026-12-17 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-12-17 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-12-16 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-12-16 |
