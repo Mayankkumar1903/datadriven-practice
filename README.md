@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-11-29 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-11-29 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-11-29 |
-| [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-11-29 |
+| [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-11-29 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-11-29 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-29 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-11-29 |
