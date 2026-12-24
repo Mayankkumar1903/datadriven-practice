@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-10 |
 | [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-10 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-10 |
-| [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-12-08 |
+| [Heavy Delivery](./practice/sql/heavy-delivery) | SQL | Easy | 2026-12-08 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-08 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-12-07 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-07 |
