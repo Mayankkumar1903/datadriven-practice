@@ -1,6 +1,6 @@
 # Here Today
 
-*You only count once a day*
+*Part of the crowd came twice*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/here_today)
 
