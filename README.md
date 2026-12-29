@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ivory_stone_4064), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-28 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-12-23 |
 | [Outranked, Not Outearned](./practice/sql/outranked-not-outearned) | SQL | Medium | 2026-12-23 |
